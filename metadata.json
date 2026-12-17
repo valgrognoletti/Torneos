@@ -1,0 +1,6 @@
+{
+  "name": "EA FC Couch Cup",
+  "description": "Organizador mobile-first de torneos de EA FC / FIFA y sorteos con amigos en el sillón.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
